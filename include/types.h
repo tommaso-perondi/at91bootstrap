@@ -42,7 +42,12 @@ typedef signed long long s64;
 typedef unsigned long size_t;
 typedef signed long ssize_t;
 
+#ifndef __bool_true_false_are_defined
+#if __STDC_VERSION__ < 202311L
 typedef unsigned char bool;
+#endif
+#endif
+
 #define false	0U
 #define true	1U
 

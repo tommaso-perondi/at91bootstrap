@@ -443,7 +443,7 @@ static unsigned int set_default_sn(void)
 	unsigned int vendor_dm = 0;
 	unsigned int vendor_ek = 0;
 
-#if defined(CONFIG_AT91SAM9X5EK)
+#if defined(CONFIG_AT91SAM9X5EK) || defined(CONFIG_COSINO)
 	/* at91sam9x5ek
 	 * CPU Module: SAM9X25-CM, EMBEST
 	 * Display Module: SAM9x5-DM, FLEX
@@ -511,7 +511,7 @@ static unsigned int set_default_rev(void)
 	unsigned int rev_id_dm;
 	unsigned int rev_id_ek;
 
-#if defined(CONFIG_AT91SAM9X5EK)
+#if defined(CONFIG_AT91SAM9X5EK) || defined(CONFIG_COSINO)
 	/* at91sam9x5ek
 	 * CPU Module: 'B', '1'
 	 * Display Module: 'B', '0'

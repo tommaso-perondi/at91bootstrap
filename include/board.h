@@ -127,7 +127,9 @@
 #ifdef CONFIG_SAMA7G5EK
 #include "sama7g5ek.h"
 #endif
-
+#ifdef CONFIG_COSINO
+#include "cosino.h"
+#endif
 #include "contrib_board.h"
 
 /*
